@@ -1,0 +1,19 @@
+{
+  "name": "dentalos-revenue-operations-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DentalOS MVP demo: a dental revenue operations platform that recovers missed calls, converts leads, restores recall, reduces no-shows, and creates office follow-up tasks.",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "validate": "node scripts/validate-demo.mjs"
+  },
+  "keywords": [
+    "dental",
+    "revenue-operations",
+    "patient-conversion",
+    "recall",
+    "missed-call-recovery"
+  ],
+  "license": "UNLICENSED"
+}
